@@ -1,0 +1,236 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="StudentDBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="BatchTB">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Batch" Type="varchar" MaxLength="50" />
+          <Property Name="year" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="CourseTB">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Course" Type="varchar" MaxLength="50" />
+          <Property Name="Duration" Type="int" />
+        </EntityType>
+        <EntityType Name="RegistrationTB">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="FullName" Type="varchar" MaxLength="50" />
+          <Property Name="Email" Type="varchar" MaxLength="50" />
+          <Property Name="Gender" Type="varchar" MaxLength="50" />
+          <Property Name="Batch_id" Type="int" />
+          <Property Name="Course_id" Type="int" />
+          <Property Name="Phone" Type="varchar" MaxLength="10" />
+          <Property Name="Address" Type="varchar" MaxLength="500" />
+        </EntityType>
+        <EntityType Name="User">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Username" Type="varchar" MaxLength="500" />
+          <Property Name="Password" Type="varchar" MaxLength="500" />
+        </EntityType>
+        <Association Name="FK_RegistrationTB_BatchTB">
+          <End Role="BatchTB" Type="Self.BatchTB" Multiplicity="0..1" />
+          <End Role="RegistrationTB" Type="Self.RegistrationTB" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="BatchTB">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="RegistrationTB">
+              <PropertyRef Name="Batch_id" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_RegistrationTB_CourseTB">
+          <End Role="CourseTB" Type="Self.CourseTB" Multiplicity="0..1" />
+          <End Role="RegistrationTB" Type="Self.RegistrationTB" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="CourseTB">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="RegistrationTB">
+              <PropertyRef Name="Course_id" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="StudentDBModelStoreContainer">
+          <EntitySet Name="BatchTB" EntityType="Self.BatchTB" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="CourseTB" EntityType="Self.CourseTB" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="RegistrationTB" EntityType="Self.RegistrationTB" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="User" EntityType="Self.User" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK_RegistrationTB_BatchTB" Association="Self.FK_RegistrationTB_BatchTB">
+            <End Role="BatchTB" EntitySet="BatchTB" />
+            <End Role="RegistrationTB" EntitySet="RegistrationTB" />
+          </AssociationSet>
+          <AssociationSet Name="FK_RegistrationTB_CourseTB" Association="Self.FK_RegistrationTB_CourseTB">
+            <End Role="CourseTB" EntitySet="CourseTB" />
+            <End Role="RegistrationTB" EntitySet="RegistrationTB" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="StudentDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="BatchTB">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Batch" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="year" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="RegistrationTBs" Relationship="Self.FK_RegistrationTB_BatchTB" FromRole="BatchTB" ToRole="RegistrationTB" />
+        </EntityType>
+        <EntityType Name="CourseTB">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Course" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Duration" Type="Int32" />
+          <NavigationProperty Name="RegistrationTBs" Relationship="Self.FK_RegistrationTB_CourseTB" FromRole="CourseTB" ToRole="RegistrationTB" />
+        </EntityType>
+        <EntityType Name="RegistrationTB">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="FullName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Gender" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Batch_id" Type="Int32" />
+          <Property Name="Course_id" Type="Int32" />
+          <Property Name="Phone" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="Address" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="BatchTB" Relationship="Self.FK_RegistrationTB_BatchTB" FromRole="RegistrationTB" ToRole="BatchTB" />
+          <NavigationProperty Name="CourseTB" Relationship="Self.FK_RegistrationTB_CourseTB" FromRole="RegistrationTB" ToRole="CourseTB" />
+        </EntityType>
+        <Association Name="FK_RegistrationTB_BatchTB">
+          <End Role="BatchTB" Type="Self.BatchTB" Multiplicity="0..1" />
+          <End Role="RegistrationTB" Type="Self.RegistrationTB" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="BatchTB">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="RegistrationTB">
+              <PropertyRef Name="Batch_id" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_RegistrationTB_CourseTB">
+          <End Role="CourseTB" Type="Self.CourseTB" Multiplicity="0..1" />
+          <End Role="RegistrationTB" Type="Self.RegistrationTB" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="CourseTB">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="RegistrationTB">
+              <PropertyRef Name="Course_id" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="StudentDBEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="BatchTBs" EntityType="Self.BatchTB" />
+          <EntitySet Name="CourseTBs" EntityType="Self.CourseTB" />
+          <EntitySet Name="RegistrationTBs" EntityType="Self.RegistrationTB" />
+          <AssociationSet Name="FK_RegistrationTB_BatchTB" Association="Self.FK_RegistrationTB_BatchTB">
+            <End Role="BatchTB" EntitySet="BatchTBs" />
+            <End Role="RegistrationTB" EntitySet="RegistrationTBs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_RegistrationTB_CourseTB" Association="Self.FK_RegistrationTB_CourseTB">
+            <End Role="CourseTB" EntitySet="CourseTBs" />
+            <End Role="RegistrationTB" EntitySet="RegistrationTBs" />
+          </AssociationSet>
+          <EntitySet Name="Users" EntityType="StudentDBModel.User" />
+        </EntityContainer>
+        <EntityType Name="User">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Username" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Password" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+        </EntityType>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="StudentDBModelStoreContainer" CdmEntityContainer="StudentDBEntities">
+          <EntitySetMapping Name="BatchTBs">
+            <EntityTypeMapping TypeName="StudentDBModel.BatchTB">
+              <MappingFragment StoreEntitySet="BatchTB">
+                <ScalarProperty Name="ID" ColumnName="ID" />
+                <ScalarProperty Name="Batch" ColumnName="Batch" />
+                <ScalarProperty Name="year" ColumnName="year" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CourseTBs">
+            <EntityTypeMapping TypeName="StudentDBModel.CourseTB">
+              <MappingFragment StoreEntitySet="CourseTB">
+                <ScalarProperty Name="ID" ColumnName="ID" />
+                <ScalarProperty Name="Course" ColumnName="Course" />
+                <ScalarProperty Name="Duration" ColumnName="Duration" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="RegistrationTBs">
+            <EntityTypeMapping TypeName="StudentDBModel.RegistrationTB">
+              <MappingFragment StoreEntitySet="RegistrationTB">
+                <ScalarProperty Name="ID" ColumnName="ID" />
+                <ScalarProperty Name="FullName" ColumnName="FullName" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="Gender" ColumnName="Gender" />
+                <ScalarProperty Name="Batch_id" ColumnName="Batch_id" />
+                <ScalarProperty Name="Course_id" ColumnName="Course_id" />
+                <ScalarProperty Name="Phone" ColumnName="Phone" />
+                <ScalarProperty Name="Address" ColumnName="Address" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Users">
+            <EntityTypeMapping TypeName="StudentDBModel.User">
+              <MappingFragment StoreEntitySet="User">
+                <ScalarProperty Name="Password" ColumnName="Password" />
+                <ScalarProperty Name="Username" ColumnName="Username" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

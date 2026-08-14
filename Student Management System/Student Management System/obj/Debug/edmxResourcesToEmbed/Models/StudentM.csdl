@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="StudentDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="BatchTB">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Batch" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="year" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="RegistrationTBs" Relationship="Self.FK_RegistrationTB_BatchTB" FromRole="BatchTB" ToRole="RegistrationTB" />
+  </EntityType>
+  <EntityType Name="CourseTB">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Course" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Duration" Type="Int32" />
+    <NavigationProperty Name="RegistrationTBs" Relationship="Self.FK_RegistrationTB_CourseTB" FromRole="CourseTB" ToRole="RegistrationTB" />
+  </EntityType>
+  <EntityType Name="RegistrationTB">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FullName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Email" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Gender" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Batch_id" Type="Int32" />
+    <Property Name="Course_id" Type="Int32" />
+    <Property Name="Phone" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Name="Address" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="BatchTB" Relationship="Self.FK_RegistrationTB_BatchTB" FromRole="RegistrationTB" ToRole="BatchTB" />
+    <NavigationProperty Name="CourseTB" Relationship="Self.FK_RegistrationTB_CourseTB" FromRole="RegistrationTB" ToRole="CourseTB" />
+  </EntityType>
+  <Association Name="FK_RegistrationTB_BatchTB">
+    <End Role="BatchTB" Type="Self.BatchTB" Multiplicity="0..1" />
+    <End Role="RegistrationTB" Type="Self.RegistrationTB" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="BatchTB">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="RegistrationTB">
+        <PropertyRef Name="Batch_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_RegistrationTB_CourseTB">
+    <End Role="CourseTB" Type="Self.CourseTB" Multiplicity="0..1" />
+    <End Role="RegistrationTB" Type="Self.RegistrationTB" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CourseTB">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="RegistrationTB">
+        <PropertyRef Name="Course_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="StudentDBEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="BatchTBs" EntityType="Self.BatchTB" />
+    <EntitySet Name="CourseTBs" EntityType="Self.CourseTB" />
+    <EntitySet Name="RegistrationTBs" EntityType="Self.RegistrationTB" />
+    <AssociationSet Name="FK_RegistrationTB_BatchTB" Association="Self.FK_RegistrationTB_BatchTB">
+      <End Role="BatchTB" EntitySet="BatchTBs" />
+      <End Role="RegistrationTB" EntitySet="RegistrationTBs" />
+    </AssociationSet>
+    <AssociationSet Name="FK_RegistrationTB_CourseTB" Association="Self.FK_RegistrationTB_CourseTB">
+      <End Role="CourseTB" EntitySet="CourseTBs" />
+      <End Role="RegistrationTB" EntitySet="RegistrationTBs" />
+    </AssociationSet>
+    <EntitySet Name="Users" EntityType="StudentDBModel.User" />
+  </EntityContainer>
+  <EntityType Name="User">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Username" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="Password" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+  </EntityType>
+</Schema>

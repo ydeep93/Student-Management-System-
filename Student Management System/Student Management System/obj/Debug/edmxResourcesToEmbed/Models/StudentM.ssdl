@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="StudentDBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="BatchTB">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Batch" Type="varchar" MaxLength="50" />
+    <Property Name="year" Type="varchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="CourseTB">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Course" Type="varchar" MaxLength="50" />
+    <Property Name="Duration" Type="int" />
+  </EntityType>
+  <EntityType Name="RegistrationTB">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="FullName" Type="varchar" MaxLength="50" />
+    <Property Name="Email" Type="varchar" MaxLength="50" />
+    <Property Name="Gender" Type="varchar" MaxLength="50" />
+    <Property Name="Batch_id" Type="int" />
+    <Property Name="Course_id" Type="int" />
+    <Property Name="Phone" Type="varchar" MaxLength="10" />
+    <Property Name="Address" Type="varchar" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="User">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Username" Type="varchar" MaxLength="500" />
+    <Property Name="Password" Type="varchar" MaxLength="500" />
+  </EntityType>
+  <Association Name="FK_RegistrationTB_BatchTB">
+    <End Role="BatchTB" Type="Self.BatchTB" Multiplicity="0..1" />
+    <End Role="RegistrationTB" Type="Self.RegistrationTB" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="BatchTB">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="RegistrationTB">
+        <PropertyRef Name="Batch_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_RegistrationTB_CourseTB">
+    <End Role="CourseTB" Type="Self.CourseTB" Multiplicity="0..1" />
+    <End Role="RegistrationTB" Type="Self.RegistrationTB" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CourseTB">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="RegistrationTB">
+        <PropertyRef Name="Course_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="StudentDBModelStoreContainer">
+    <EntitySet Name="BatchTB" EntityType="Self.BatchTB" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CourseTB" EntityType="Self.CourseTB" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="RegistrationTB" EntityType="Self.RegistrationTB" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="User" EntityType="Self.User" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_RegistrationTB_BatchTB" Association="Self.FK_RegistrationTB_BatchTB">
+      <End Role="BatchTB" EntitySet="BatchTB" />
+      <End Role="RegistrationTB" EntitySet="RegistrationTB" />
+    </AssociationSet>
+    <AssociationSet Name="FK_RegistrationTB_CourseTB" Association="Self.FK_RegistrationTB_CourseTB">
+      <End Role="CourseTB" EntitySet="CourseTB" />
+      <End Role="RegistrationTB" EntitySet="RegistrationTB" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

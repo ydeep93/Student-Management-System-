@@ -1,0 +1,525 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DKY\\source\\repos\\Student Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\registration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\registration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\registration\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\registration\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\course\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\course\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\batch\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\batch\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\batch\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\batch\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\batch\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\batch\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\course\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\course\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|c:\\users\\dky\\source\\repos\\student management system\\student management system\\views\\registration\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\registration\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\registration\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\registration\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\course\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\course\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\registration\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\registration\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\course\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\course\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|c:\\users\\dky\\source\\repos\\student management system\\student management system\\views\\batch\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\batch\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\account\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\account\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\models\\registrationtb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\models\\registrationtb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\models\\batchtb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\models\\batchtb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\models\\coursetb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\models\\coursetb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\models\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\models\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\models\\studentm.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\models\\studentm.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\controllers\\batchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\controllers\\batchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|C:\\Users\\DKY\\source\\repos\\Student Management System\\student management system\\views\\batch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8507AC92-AD71-4A8D-A6F7-B8915D167B1C}|Student Management System\\Student Management System.csproj|solutionrelative:student management system\\views\\batch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 27,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Registration\\Details.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Registration\\Details.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Registration\\Details.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Registration\\Details.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwEsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-12T06:32:24.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Batch\\Create.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Batch\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Batch\\Create.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Batch\\Create.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAkwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T05:44:35.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Student Management System\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\User.cs",
+              "RelativeToolTip": "Student Management System\\Models\\User.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T08:32:34.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Signup.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Account\\Signup.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Account\\Signup.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Account\\Signup.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Account\\Signup.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAkwEQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-11T07:36:59.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAkwFIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-11T07:30:32.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Membership.cs",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\Membership.cs",
+              "RelativeDocumentMoniker": "Student Management System\\Models\\Membership.cs",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\Membership.cs",
+              "RelativeToolTip": "Student Management System\\Models\\Membership.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T07:28:02.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "Student Management System\\Controllers\\RegistrationController.cs",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "Student Management System\\Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T07:19:03.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Student Management System\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Student Management System\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T07:18:45.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BatchController.cs",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Controllers\\BatchController.cs",
+              "RelativeDocumentMoniker": "Student Management System\\Controllers\\BatchController.cs",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Controllers\\BatchController.cs",
+              "RelativeToolTip": "Student Management System\\Controllers\\BatchController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwA0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T07:15:57.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Web.config",
+              "RelativeDocumentMoniker": "Student Management System\\Web.config",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Web.config",
+              "RelativeToolTip": "Student Management System\\Web.config",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-08-11T06:25:16.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Student Management System\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Student Management System\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T06:23:05.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegistrationTB.cs",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\RegistrationTB.cs",
+              "RelativeDocumentMoniker": "Student Management System\\Models\\RegistrationTB.cs",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\RegistrationTB.cs",
+              "RelativeToolTip": "Student Management System\\Models\\RegistrationTB.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T05:57:46.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CourseTB.cs",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\CourseTB.cs",
+              "RelativeDocumentMoniker": "Student Management System\\Models\\CourseTB.cs",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\CourseTB.cs",
+              "RelativeToolTip": "Student Management System\\Models\\CourseTB.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA5wBoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T05:57:09.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BatchTB.cs",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\BatchTB.cs",
+              "RelativeDocumentMoniker": "Student Management System\\Models\\BatchTB.cs",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\BatchTB.cs",
+              "RelativeToolTip": "Student Management System\\Models\\BatchTB.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T05:54:50.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAANAAAAAAAAAAAAAgwOAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:51:02.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Registration\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Registration\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Registration\\Edit.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Registration\\Edit.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:35:51.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Registration\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Registration\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Registration\\Delete.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Registration\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:32:21.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Registration\\Create.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Registration\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Registration\\Create.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Registration\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwCIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:31:15.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Course\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Course\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Course\\Edit.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Course\\Edit.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAEYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:26:46.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Course\\Details.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Course\\Details.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Course\\Details.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Course\\Details.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:23:51.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Course\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Course\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Course\\Delete.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Course\\Delete.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:16:28.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Course\\Create.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Course\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Course\\Create.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Course\\Create.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:12:15.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Batch\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Batch\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Batch\\Edit.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Batch\\Edit.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwEsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T06:05:39.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Batch\\Details.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Batch\\Details.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Batch\\Details.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Batch\\Details.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T05:58:15.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Batch\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Batch\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Batch\\Delete.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Batch\\Delete.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwBYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-07T05:52:24.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-06T12:59:33.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Registration\\Index.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Registration\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Registration\\Index.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Registration\\Index.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAkwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-06T12:57:33.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Course\\Index.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Course\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Course\\Index.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Course\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-06T12:56:19.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Batch\\Index.cshtml",
+              "RelativeDocumentMoniker": "Student Management System\\Views\\Batch\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Views\\Batch\\Index.cshtml",
+              "RelativeToolTip": "Student Management System\\Views\\Batch\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-06T12:55:23.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StudentM.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\StudentM.edmx",
+              "RelativeDocumentMoniker": "Student Management System\\Models\\StudentM.edmx",
+              "ToolTip": "C:\\Users\\DKY\\source\\repos\\Student Management System\\Student Management System\\Models\\StudentM.edmx [Diagram1]",
+              "RelativeToolTip": "Student Management System\\Models\\StudentM.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-08-06T12:52:50.31Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
